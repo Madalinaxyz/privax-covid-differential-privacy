@@ -13,6 +13,14 @@ This is a diploma project for the Faculty of Automatic Control and Computers, 20
 
 ---
 
+## Motivation
+
+Vaccines are one of the great successes of modern medicine, and keeping public trust in them strong depends on listening well to the people who receive them. Most everyday side effects are mild and short lived, but they are still worth recording, because good safety science grows from complete, honest data. Today a lot of that experience has nowhere to go: official registries focus on clinically confirmed cases, so the ordinary reports that would round out the picture are left out.
+
+Privax closes that gap. It gives anyone a simple, anonymous way to contribute what they experienced, and protects every published number with differential privacy, a formal guarantee that an individual report can never be singled out. People can contribute freely, and researchers and the public get a fuller, more trustworthy picture in return.
+
+---
+
 ## Key features
 
 - **Anonymous reporting.** A report is never linked to the account that submitted it. Even the database cannot tell who wrote it.
